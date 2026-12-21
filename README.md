@@ -99,6 +99,12 @@ Developed a Customer Behavior Dashboard to communicate key findings.
 - Revenue by Age Group
 - Sales by Age Group
 
+### 4. Project Presentation – Gamma
+
+Created a professional project presentation using Gamma to communicate the project objectives, analytical workflow, key findings, and business recommendations.
+
+**Presentation Tool:** Gamma AI
+
 ## 💡 Key Business Insights
 
 - Male customers generated higher total revenue than female customers in the analysed dataset.
